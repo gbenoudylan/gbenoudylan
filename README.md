@@ -1,6 +1,6 @@
 Salut, je suis Dylan 👋
 
-🎓 Ingénieur généraliste en 5e année — spécialisation Architecture Réseaux à l'EIGSI La Rochelle 🏦 Actuellement en stage de fin d'études chez Ecobank — Systems & Network Engineering (La Défense) 🌍 Basé en France | Ouvert aux opportunités en Réseaux & Cybersécurité
+🎓 Ingénieur en 5e année — spécialisation Architecture Réseaux, Systèmes et Cybersécurité 🏦 Actuellement en stage de fin d'études chez Ecobank — Systems & Network Engineering (La Défense) 🌍 Basé en France | Ouvert aux opportunités en Réseaux & Cybersécurité
 
 🛠️ Stack & compétences
 
