@@ -5,14 +5,16 @@
 </p>
 
 <p align="center">
-  🎓 Ingénieur en 5ᵉ année — Architecture Réseaux, Systèmes et Cybersécurité<br>
-  🌍 Ouvert aux opportunités en Réseaux, Cloud & Cybersécurité<br>
+  🎓 Ingénieur EIGSI La Rochelle — Architecture Réseaux, Systèmes et Cybersécurité (diplôme mars 2027, attestation de réussite disponible)<br>
+  🚀 <b>Disponible dès novembre 2026</b> — CDI en cybersécurité, IAM ou infrastructure réseau · Île-de-France<br>
   🇧🇯 Objectif long terme : fintech & sécurité en Afrique de l'Ouest
 </p>
 
 <p align="center">
+  <a href="https://gbenoudylan.github.io"><img src="https://img.shields.io/badge/Portfolio-2E9EF7?style=for-the-badge&logo=githubpages&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/dylan-maxence-gbenou-709867218/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:dm.gbenou.26@edu.eigsi.org"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="mailto:gbenoudylan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://gbenoudylan.github.io/CV_Dylan_Gbenou.pdf"><img src="https://img.shields.io/badge/CV-PDF-444?style=for-the-badge"></a>
 </p>
 
 ---
@@ -38,19 +40,19 @@
 ### 📌 Projets phares
 
 **🔍 [access-review-toolkit](https://github.com/gbenoudylan/access-review-toolkit)**
-Outil de détection automatique d'anomalies d'accès IAM (comptes orphelins, dormants, privilèges non justifiés) — ingestion universelle sur 11 formats de fichiers (CSV, Excel, LDIF, XML, PDF, ZIP...), croisement IAM+RH, détection de conflits de séparation des tâches (SoD), workflow de validation, dashboard Streamlit avec export Excel/PDF. 36 tests automatisés.
+Outil de détection automatique d'anomalies d'accès IAM (comptes orphelins, dormants, privilèges non justifiés) — ingestion universelle sur 11 formats de fichiers (CSV, Excel, LDIF, XML, PDF, ZIP...), croisement IAM+RH, détection de conflits de séparation des tâches (SoD), workflow de validation, dashboard Streamlit avec export Excel/PDF. 550 tests automatisés.
 
 **🛡️ [vuln_tracker_phase1](https://github.com/gbenoudylan/vuln_tracker_phase1)**
 Pipeline de priorisation et suivi de vulnérabilités, aligné sur les méthodologies du secteur (Tenable VPR, Qualys QDS) : score composite CVSS + EPSS + criticité métier + statut EOL, enrichissement via les API NVD et FIRST.org (avec cache et gestion du rate-limit), dashboard interactif, export du plan de remédiation en Excel/PDF.
 
 **🔐 [BudgetTracker](https://github.com/gbenoudylan/BudgetTracker)**
-App iOS de gestion budgétaire (Swift/SwiftUI) construite ET auditée selon une méthodologie OWASP Mobile Top 10. Chiffrement AES-256-GCM, authentification Face ID, détection de jailbreak — 30 tests unitaires.
+App iOS de gestion budgétaire (Swift/SwiftUI) construite ET auditée selon une méthodologie OWASP Mobile Top 10. Chiffrement AES-256-GCM, authentification Face ID, détection de jailbreak — 48 tests unitaires. Version web : [budgettracker-web](https://github.com/gbenoudylan/budgettracker-web).
 
 **🖧 [network-simulation-cisco](https://github.com/gbenoudylan/network-simulation-cisco)**
 Simulation d'une architecture réseau d'entreprise 3 niveaux (bordure/cœur/accès), OSPF, VLANs, redondance dual-homed.
 
 **☁️ [terraform-multicloud-lab](https://github.com/gbenoudylan/terraform-multicloud-lab)**
-Infrastructure as Code déployant et interconnectant un environnement AWS ⇄ Azure via VPN Site-to-Site.
+Lab d'Infrastructure as Code : réseau AWS (VPC, EC2, S3) et passerelle VPN Site-to-Site IPSec vers Azure, déployés avec Terraform.
 
 ---
 
