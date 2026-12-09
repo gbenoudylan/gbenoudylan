@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  🎓 Ingénieur EIGSI La Rochelle — Architecture Réseaux, Systèmes et Cybersécurité (diplôme mars 2027, attestation de réussite disponible)<br>
-  🚀 <b>Disponible dès novembre 2026</b> — CDI en cybersécurité, IAM ou infrastructure réseau · Île-de-France<br>
+  🎓 Ingénieur EIGSI La Rochelle (grade de Master) — Architecture Réseaux, Systèmes et Cybersécurité · <b>diplômé le 3 décembre 2026</b><br>
+  🚀 <b>Disponible immédiatement</b> — CDI en cybersécurité, IAM, infrastructure réseau ou gestion de projet IT · Île-de-France<br>
   🇧🇯 Objectif long terme : fintech & sécurité en Afrique de l'Ouest
 </p>
 
