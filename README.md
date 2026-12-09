@@ -32,7 +32,7 @@
 
 **Réseaux** — OSPF · VLAN · Architecture 3 niveaux · VPN / IPSec
 **Systèmes & IAM** — Active Directory · Azure AD · Microsoft Intune (MDM) · Revue d'accès & détection d'anomalies
-**Sécurité** — SIEM ArcSight · OWASP Mobile Top 10 · Priorisation de vulnérabilités (CVSS/EPSS) · Chiffrement (AES-GCM)
+**Sécurité** — OWASP Mobile Top 10 · Priorisation de vulnérabilités (CVSS/EPSS) · Chiffrement (AES-GCM)
 **Monitoring** — Centreon
 
 ---
